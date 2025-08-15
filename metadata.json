@@ -1,0 +1,5 @@
+{
+  "name": "Video Cartoonizer AI",
+  "description": "An application that takes a short video clip, uses AI to analyze its first frame, and generates a new, cartoon-style animated video inspired by it.",
+  "requestFramePermissions": []
+}
